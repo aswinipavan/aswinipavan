@@ -120,8 +120,14 @@ I'm a Computer Science & Engineering undergraduate at **Saveetha School of Engin
 
 ---
 
-## 🎓 Education
+## 🏆 Certifications & Education
 
+### Certifications
+- **Oracle Certified Specialist — Oracle Database SQL Certified Specialist** *(Oracle University · Jul 2025 · ID: `101983987OCSSQL12C`)*
+- **NPTEL Online Certification — Introduction to Internet of Things** *(IIT Kharagpur / SWAYAM · Jul–Oct 2025 · Roll No: `NPTEL25CS147S1059200736`)*
+- **Artificial Intelligence Internship Certificate** *(Corizo Pvt Ltd · Aug–Oct 2025 · ID: `CRZ009882`)*
+
+### Education
 - **B.Tech in Computer Science & Engineering** — *Saveetha School of Engineering, Chennai* (`2023 – 2027`) · **CGPA: 8.23 / 10**
 - **Senior Secondary (XII), Science** — *Narayana Junior College, Andhra State Board* (`2023`) · **89.90%**
 
