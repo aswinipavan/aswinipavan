@@ -5,8 +5,9 @@
 **B.Tech Computer Science & Engineering Student (2023–2027) · Full-Stack Developer & AI/ML Builder**
 
 [![Email](https://img.shields.io/badge/Email-aswinipavan86%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aswinipavan86@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aswini%20Pavan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aswini-pavan-39a860373/)
 [![Live Project](https://img.shields.io/badge/Live%20Demo-AI%20Study%20Planner-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-study-planner-jhh9.vercel.app)
-[![Location](https://img.shields.io/badge/Location-Chennai%2C%20India-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Location](https://img.shields.io/badge/Location-Chennai%2C%20India-4B5563?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
